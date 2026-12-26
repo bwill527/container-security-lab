@@ -1,0 +1,12 @@
+.git/
+.github/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.tar
+__pycache__/
+reports/
+README.md
+Dockerfile.v1

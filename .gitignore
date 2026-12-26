@@ -1,0 +1,18 @@
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python environments and cache
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Container image archives
+*.tar
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+FROM alpine:3.25.1
+WORKDIR /app
+CMD ["echo", "Container Security Lab is running"]
