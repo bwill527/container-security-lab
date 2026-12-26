@@ -17,7 +17,7 @@ This project demostrates hands-on DevSecOps practices through container vulnerab
 - Git and Github
 - Ubuntu (WSL 2)
 - Visual Studio Code
-- Github Actions (Planned)
+- Github Actions 
 
 ## Project Objectives
 - Identify container security vulnerabilites.
@@ -28,7 +28,7 @@ This project demostrates hands-on DevSecOps practices through container vulnerab
 - Implement automated secuirty scanning in a CI/CD pipeline.
 
 ## Project Status
-In Progress
+Completed
 
 ## Vulnerability Assessment Results
 
@@ -68,3 +68,31 @@ guarantee that the container is free of all security risks.
 - Linux package management
 - Security reporting
 - Security validation
+
+## Automated CI/CD Pipeline
+
+Implemented a GitHub Actions workflow to automate
+container builds, functionality testing, vulnerability
+scanning, and security reporting.
+
+### Pipeline Results
+
+- Docker image build: Passed
+- Container functionality test: Passed
+- Trivy security scan: Passed
+- High severity findings: 0
+- Critical severity findings: 0
+- Security report upload: Passed
+- Security test job duration: 34 seconds
+
+### Project Conclusion
+
+Successfully implemented and verified an automated
+container security pipeline, achieving a 100% reduction
+in locally detected vulnerabilities and passing the
+automated high and critical severity security gate.
+
+The project demonstrates practical DevSecOps principles,
+including shift-left security, vulnerability management,
+regression testing, and continuous integration.
+
